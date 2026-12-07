@@ -1,0 +1,47 @@
+void resetArray(int arr[],int n) {
+  for (int = 0;i < n; i++) {
+    arr[i] = mynumbers[i];
+  }
+}
+void printArray(int arr[],int n){
+  printf("Sorted array:");
+  for(int i = 0;i < n;i++){
+    printf("%d",arr[i]);
+  }
+  printf("\n");
+}
+int main() {
+  srand(time(NULL));
+  int size = sizeof(mynumbers)/
+sizeof(mynumbers[0]);
+  int arr[size];
+  for (int i = 0;i < size;i++){
+    arr[i] = mynumbers[i];
+}
+printf ("original array:");
+for (int i = 0;i < size;i++){
+  printf("%d",arr[i]);
+}
+printf("\n"):
+//bubbleSort
+struct rusage usage:
+getrusage(RUSAGE_SELF,
+&usage);
+  long start_time =
+usage.ru_utime.tv_sec * 1000000
++ usage.ru_utime.tv_usec;
+  bubbleSort(arr,size);
+  getrusage(RUSAGE_SELF,
+&usage);
+  long and_time=
+usage.ru_time.tv_sec * 1000000
++usage.ru_utime.tv_usec;
+  printf("Bubble Sort: ");
+  for (int i = 0; i < size; i++){
+    printf("%d",arr[i]);
+  }
+  printf("Execution time: %ld
+microseconds\n",end+time-
+start_time);
+  printf("memory usage:%ld 
+kilobytes\n",usage.ru_maxrss);
